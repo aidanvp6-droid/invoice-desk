@@ -1,5 +1,7 @@
 # Invoice Processing & Exception Review
 
+**[Open the Invoice Desk demo](https://aidanvp6-droid.github.io/projects/invoice-desk/)** · [Aidan Paul’s portfolio](https://aidanvp6-droid.github.io/)
+
 This application extracts fields from one-page supplier invoices, checks them against orders and receipts, and routes exceptions to a reviewer. The demo uses fictional records. It never sends payments.
 
 **Python · FastAPI · SQLite · scikit-learn · JavaScript · document processing**
@@ -8,9 +10,9 @@ This application extracts fields from one-page supplier invoices, checks them ag
 
 ## Try the demo
 
-Open [Invoice-Desk.html](Invoice-Desk.html) on GitHub, choose **Download raw file**, then open the downloaded file in a browser. The demo runs offline without installation.
+[Launch the interactive demo](https://aidanvp6-droid.github.io/projects/invoice-desk/) in your browser. For offline use, open [Invoice-Desk.html](Invoice-Desk.html) on GitHub, select **Download raw file**, and open the downloaded file in your browser.
 
-Open **case 1** to see why a mathematically correct $205 invoice still needs review. Compare cases **2 and 7** to see how duplicate invoices are handled. The offline replay resets on refresh.
+Open **case 1** to see why a mathematically correct $205 invoice still needs review. Compare cases **2 and 7** to see how duplicate invoices are handled. The demo resets on refresh.
 
 ## Two-minute demo
 

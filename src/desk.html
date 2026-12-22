@@ -1,0 +1,132 @@
+<!doctype html><html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invoice Desk | Accounts payable review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#162643;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}header{border-bottom:1px solid #dce2eb;background:white}.wrap{max-width:1340px;width:93%;margin:auto}
+nav,.line,.row,.tools,.brand,.navlinks,.pair,.actions{display:flex;align-items:center;gap:12px}nav,.line,.row,.pair{justify-content:space-between}nav{min-height:70px}.brand{font-size:21px;font-weight:720;letter-spacing:-.7px;gap:10px}.brand svg{width:34px}.navlinks{align-self:stretch;gap:24px}.navlinks button{border:0;border-radius:0;border-bottom:3px solid transparent;background:none;color:#63728b;padding:4px 0 1px}.navlinks .active{border-color:#325ce2;color:#264bc6}.tag,.pill{font-size:12px;line-height:1.4;font-weight:550;border-radius:7px;padding:4px 8px;white-space:nowrap}.tag{color:#4c6095;background:#eef2ff}.Review{background:#fff0d9;color:#924c0b}.Ready{background:#e5eeff;color:#254bba}.Approved{background:#e0f5eb;color:#126848}.Rejected{background:#fbe8ed;color:#942b43}
+button,input,select,textarea{font:inherit;color:inherit;padding:10px 13px;border:1px solid #d7deeb;background:white;border-radius:8px;max-width:100%}button,select{cursor:pointer}button{font-weight:570}button:hover{background:#eef3fd}button:disabled{opacity:.45;cursor:not-allowed}.primary{background:#2855d5;color:white;border-color:#2855d5}.primary:hover{background:#173eb4}.danger{color:#9b3448}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #869ff2}
+main{padding:30px 0 24px}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,3vw,37px);letter-spacing:-1.2px;line-height:1.2;font-weight:650;margin-bottom:7px}h2{font-size:20px;letter-spacing:-.55px}h3{font-size:15px;font-weight:650}.muted,small,footer{color:#62718a;font-size:13px}.intro{margin-bottom:23px}.intro,.tools,.actions{flex-wrap:wrap}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:20px}.panel,.metric{background:white;border:1px solid #dce2ec;border-radius:14px;min-width:0}.metric{position:relative;padding:18px 21px;overflow:hidden}.metric .over:before{content:"";width:8px;height:8px;display:inline-block;background:#6181ec;border-radius:50%;margin:0 8px 1px 0}.metric:nth-child(2) .over:before{background:#f4a43c}.metric:nth-child(3) .over:before{background:#16a777}.metric b{display:block;font-size:30px;letter-spacing:-.9px;line-height:1.35;margin:5px 0}
+.over,th{font-size:11px;color:#60708b;text-transform:uppercase;letter-spacing:1px;font-weight:650}.work{display:grid;grid-template-columns:minmax(330px,.94fr) minmax(0,1.7fr);gap:20px;align-items:start}.filters{padding:17px 18px;border-bottom:1px solid #e3e8ef}.filters input{width:100%;min-width:0}.filters select{max-width:45%}.filters .line{gap:7px;margin-top:12px}.queue{overflow-y:auto;max-height:650px;border-radius:0 0 13px 13px}.case{display:block;width:100%;border:0;border-radius:0;border-bottom:1px solid #e8ecf3;text-align:left;padding:15px 18px;background:white}.case.selected{box-shadow:inset 4px 0 #345cd2;background:#edf3ff}.case b{font-size:14px;overflow-wrap:anywhere}.case .row+.row{margin-top:6px}.case small{font-weight:400}.row{gap:8px}.amount{font-weight:680;font-size:15px}.detail{padding:23px 25px;overflow-wrap:anywhere}.detail .line{align-items:flex-start;flex-wrap:wrap}.detail h2{font-size:23px;line-height:1.3;margin:4px 0}.bottom{margin-bottom:18px}
+.callout{padding:14px 16px;background:#edf2ff;color:#2a477a;border-radius:9px;margin:16px 0}.callout.warn{background:#fff4e4;color:#814310}.callout p{margin-top:4px}.callout.closed{background:#f1f4f8;color:#40516c}
+details{margin-top:15px;border-top:1px solid #e5eaf3;padding-top:13px}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;border-radius:8px;padding:15px;background:#f3f6fc;color:#203759;font:13px/1.6 ui-monospace,monospace}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:10px 8px 10px 0;border-bottom:1px solid #e8ecf3;vertical-align:top}th{letter-spacing:.5px}td:first-child{color:#5b6b84}td:last-child{text-align:right;padding-right:0}th:last-child{text-align:right}td.bad{color:#a14b05;font-weight:650}td.good{color:#137252}.decision{margin-top:16px}.decision input{width:100%;margin:7px 0 10px}.decision label,.edit label{display:block;font-size:13px;font-weight:560}.actions{gap:9px}.edit{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.edit input{display:block;width:100%;margin-top:4px}.event{border-left:2px solid #d7e1f8;padding:0 0 14px 13px;margin:12px 0 0}.event p{font-size:13px;color:#5a6a83}.event details{border:0;margin:3px 0;padding:0;font-size:12px}footer{padding-bottom:25px}.notice{color:#91351b;background:#fff1ed;border:1px solid #fcded5;border-radius:9px;padding:12px;margin:0 0 15px}.empty{padding:30px;color:#607089;text-align:center}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.two .panel,.wide{padding:23px}.two p,.wide p{margin:9px 0 15px;color:#536581}.wide{margin-top:18px}.bar{overflow:hidden;height:10px;background:#ebeff7;border-radius:7px;margin:6px 0 19px}.bar i{display:block;height:100%;background:#4166db}.info{font-size:13px;margin-top:16px;color:#62718a}.right{text-align:right}#msg:empty{display:none}
+@media(max-width:930px){.work{grid-template-columns:1fr}.queue{max-height:255px}.cards{grid-template-columns:1fr 1fr}.detail{padding:18px}.two{grid-template-columns:1fr}.case{padding:12px 16px}nav{gap:8px}.navlinks{gap:18px}}
+@media(max-width:640px){nav{flex-wrap:wrap;padding-top:14px}.navlinks{width:100%;order:3;height:45px}.tag{font-size:11px}.brand{font-size:19px}.line.intro{gap:14px}.cards{gap:9px}.metric{padding:12px 13px}.metric b{font-size:24px}.metric small{font-size:12px}.over{font-size:10px;letter-spacing:.7px}.detail{padding:15px}.detail h2{font-size:20px}main{padding-top:22px}.tools,.actions{gap:6px}button,select,input{font-size:13px;padding:9px 10px}.work{gap:12px}.edit{grid-template-columns:1fr}.two .panel,.wide{padding:16px}table{font-size:13px}.detail table{min-width:450px}.detail .right{text-align:left}.case .row{gap:6px}}
+</style>
+<header><nav class="wrap">
+ <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#2855d5"/><g stroke="white" fill="none" stroke-linecap="round" stroke-width="2.3"><path d="M10 10H26 M10 16H19 M10 22H14 M19 23L22 26L28 19"/></g></svg>Invoice Desk</div>
+ <div class="navlinks"><button data-view="queue" class="active">Review queue</button><button data-view="model">Model evaluation</button></div><span class="tag" id="mode"></span>
+</nav></header>
+<main class="wrap"><div role="alert" id="msg"></div><div id="page">Loading cases…</div></main>
+<footer class="wrap" id="footer"></footer>
+<script>
+const SEED=/*SEED*/;
+const live=SEED===null,$=s=>document.querySelector(s),page=$('#page');
+let cases=[],metrics={},selected=1,view='queue',filter='All',query='';
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'}),amount=v=>Number(String(v??'').replace(/[$,]/g,''))||0;
+const pct=v=>(100*v).toFixed(1)+'%',pill=s=>'<span class="pill '+s+'">'+s+'</span>';
+const labels={vendor:'Supplier',invoice:'Invoice ID',po:'Order ID',date:'Date',sku:'Product',qty:'Units',price:'Unit price',total:'Amount due'};
+const openCase=r=>['Ready','Review'].includes(r.status);
+$('#mode').textContent=live?'Local database':'Offline demo';
+$('#footer').textContent=(live?'Local demo. Use only trusted, fictional, single-page text PDFs under 2 MB.':'Offline replay of preprocessed sample PDFs. Refresh to clear changes. Run the Python app for uploads and corrections.')+' No payments are sent.';
+function error(msg){$('#msg').innerHTML=msg?'<div class="notice">'+esc(msg)+'</div>':'';if(msg)$('#msg').scrollIntoView({block:'nearest'})}
+async function request(url,opts={}){const r=await fetch(url,opts);const data=await r.json();if(!r.ok)throw new Error(typeof data.detail==='string'?data.detail:'Please check your input.');return data}
+async function load(){let data=live?await request('/api/desk'):JSON.parse(JSON.stringify(SEED));cases=data.cases;metrics=data.metrics;render()}
+function cards(a){return '<div class="cards">'+a.map(([t,v,s])=>'<div class="metric"><div class="over">'+t+'</div><b>'+v+'</b><small>'+s+'</small></div>').join('')+'</div>'}
+function intro(t,s,actions=''){return '<div class="line intro"><div><h1>'+t+'</h1><p class="muted">'+s+'</p></div><div class="tools">'+actions+'</div></div>'}
+function table(h,rows){return '<div class="scroll"><table><thead><tr>'+h.map(k=>'<th>'+k+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+function render(){
+ document.querySelectorAll('[data-view]').forEach(b=>{b.classList.toggle('active',view===b.dataset.view);b.setAttribute('aria-pressed',view===b.dataset.view)});
+ if(view==='model'){evaluation();return}
+ const active=cases.filter(openCase),holds=active.filter(r=>r.status==='Review'),ready=active.length-holds.length;
+ const tools='<button id="export">Export audit log ↓</button>'+(live?'<button class="primary" id="upload">+ Import PDF</button><input id="file" type="file" accept=".pdf,application/pdf" hidden>':'<button class="primary" id="reset">Reset demo</button>');
+ page.innerHTML=intro('Invoice review','Compare each invoice with its purchase order and receiving record.',tools)+
+ cards([['Open invoices',active.length,cases.length+' records in this batch'],['Needs review',holds.length,'One or more exceptions'],['Ready to approve',ready,'All automated checks passed'],['On hold',money(holds.reduce((s,r)=>s+amount(r.fields.total),0)),'Reported totals on flagged items']])+
+ '<div class="work"><div class="panel"><div class="filters"><h3>Invoices</h3><div class="line"><input value="'+esc(query)+'" id="search" type="search" aria-label="Search invoices" placeholder="Supplier, invoice or PO"><select id="status" aria-label="Filter status">'+['All','Review','Ready','Approved','Rejected'].map(k=>'<option '+(k===filter?'selected':'')+'>'+k+'</option>').join('')+'</select></div></div><div class="queue" id="list"></div></div><div class="panel detail" id="detail"></div></div>';
+ $('#search').oninput=e=>{query=e.target.value;listing()};$('#status').onchange=e=>{filter=e.target.value;listing()};$('#export').onclick=exportLog;
+ if(live){$('#upload').onclick=()=>$('#file').click();$('#file').onchange=upload}
+ else $('#reset').onclick=()=>{selected=1;query='';filter='All';error('');load()};
+ listing();
+}
+function listing(){
+ const visible=cases.filter(r=>(filter==='All'||r.status===filter)&&[r.fields.vendor,r.fields.invoice,r.fields.po].join(' ').toLowerCase().includes(query.toLowerCase().trim()));
+ if(!visible.some(r=>r.id===selected))selected=visible[0]?.id;
+ const list=$('#list');
+ list.innerHTML=visible.map(r=>'<button class="case '+(r.id===selected?'selected':'')+'" data-case="'+r.id+'" aria-pressed="'+(r.id===selected)+'"><span class="row"><b>'+esc(r.fields.vendor||'Unknown supplier')+'</b>'+pill(r.status)+'</span><span class="row"><small>#'+r.id+' · '+esc(r.fields.invoice||'Unresolved')+'</small><span class="amount">'+esc(r.fields.total||'No total')+'</span></span></button>').join('')||'<p class="empty">No matching invoices.</p>';
+ document.querySelectorAll('[data-case]').forEach(b=>b.onclick=()=>{error('');selected=+b.dataset.case;listing();if(window.innerWidth<=930)$('#detail').scrollIntoView({block:'start'})});
+ detail(visible.find(r=>r.id===selected));
+}
+function events(item){
+ return '<details><summary>Audit trail · '+item.events.length+' events</summary>'+[...item.events].reverse().map(e=>'<div class="event"><div class="row"><b>'+esc(e.action)+'</b><small>'+esc(e.at)+'</small></div><p>'+esc(e.note)+'</p><details><summary>Field snapshot</summary><pre>'+esc(JSON.stringify(JSON.parse(e.snapshot),null,2))+'</pre></details></div>').join('')+'</details>';
+}
+function detail(r){
+ const el=$('#detail');if(!r){el.innerHTML='<div class="empty">Change the filters to see an invoice.</div>';return}
+ const f=r.fields,o=r.order,hold=r.status==='Review',closed=!openCase(r);
+ const expected=o?{vendor:o.vendor,po:o.po,sku:o.sku,qty:String(o.ordered),price:money(o.price_cents/100),total:money(o.ordered*o.price_cents/100)}:{};
+ let reason=closed?'Decision recorded':hold?r.issues.map(esc).join(' · '):'Ready for human approval';
+ let next=closed?'The decision is final in this demo. See the audit trail for the reviewer’s reason.':hold?'Check the source text and purchasing records before taking action.':'All eight fields were checked. A reviewer must confirm the match.';
+ if(hold&&r.issues.includes('Unit price mismatch')&&o){const diff=amount(f.total)-o.ordered*o.price_cents/100;next='The billed total is '+money(Math.abs(diff))+(diff>=0?' above':' below')+' the order value. Request a corrected invoice if the purchase terms are unchanged.'}
+ if(hold&&r.issues.some(x=>x.startsWith('Duplicate')))next='Compare this submission with the earlier invoice before rejecting the duplicate.';
+ const comparison=Object.entries(labels).map(([k,label])=>{
+ let v=f[k],w=expected[k],same=w==null?null:['price','total'].includes(k)?amount(v)===amount(w):String(v).toLowerCase()===w.toLowerCase();
+ let check=same==null?'—':same?'Match':'Check';
+ if(k==='qty'&&o&&+v>o.received){same=false;check='Short receipt'}
+ if(k==='invoice'&&r.issues.some(x=>x.startsWith('Duplicate'))){same=false;check='Duplicate'}
+ return '<tr><td>'+label+'</td><td>'+esc(v||'Missing')+'</td><td>'+esc(w||'—')+(k==='qty'&&o?' <small>('+o.received+' received)</small>':'')+'</td><td class="'+(same===true?'good':same===false?'bad':'')+'">'+check+'</td></tr>';
+ }).join('');
+ el.innerHTML='<div class="line"><div><div class="over">Case '+r.id+' &nbsp; / &nbsp; '+esc(f.invoice||'Unresolved')+'</div><h2>'+esc(f.vendor||'Unknown supplier')+'</h2><small>'+esc(f.po||'No order')+' · '+esc(f.date||'No date')+'</small></div><div class="right">'+pill(r.status)+'<h2>'+esc(f.total||'No total')+'</h2></div></div>'+
+ '<div class="callout '+(hold?'warn':closed?'closed':'')+'"><b>'+reason+'</b><p>'+next+'</p></div>'+
+ '<div class="scroll"><table><thead><tr><th>Field</th><th>Invoice</th><th>Order / receipt</th><th>Result</th></tr></thead><tbody>'+comparison+'</tbody></table></div>'+
+ '<details><summary>Source text and extraction scores</summary><p class="info">'+esc(r.name)+' · Scores indicate label classification confidence. Check the value itself against the source.</p><pre>'+esc(r.text)+'</pre><p class="muted">'+(Object.entries(r.scores).map(([k,v])=>labels[k]+' '+pct(v)).join(' · ')||'No model scores on these values.')+'</p></details>'+
+ (live&&!closed?'<details id="verify"><summary>Verify or correct extracted fields</summary><p class="info">Transcribe only what the source shows. Request a replacement invoice for a genuine discrepancy.</p><div class="edit">'+Object.entries(labels).map(([k,l])=>'<label>'+l+'<input maxlength="100" id="f_'+k+'" value="'+esc(f[k])+'"></label>').join('')+'</div><button id="save">Verify all fields and recheck</button><p class="info">Enter your verification reason below before saving.</p></details>':'')+
+ events(r)+(closed?'':'<div class="decision"><label for="note">Reviewer note</label><input id="note" maxlength="240" placeholder="Enter a reason for your decision"><div class="actions"><button id="approve" class="primary" '+(hold?'disabled':'')+'>Approve invoice</button><button id="reject" class="danger">Reject invoice</button><small>No payment is sent.</small></div></div>');
+ if(!closed){
+  $('#approve').onclick=()=>decide(r,'Approved');$('#reject').onclick=()=>decide(r,'Rejected');
+  if(live)$('#save').onclick=()=>decide(r,'Verified',Object.fromEntries(Object.keys(labels).map(k=>[k,$('#f_'+k).value])));
+ }
+}
+async function decide(r,action,fields){
+ const note=$('#note').value.trim();if(note.length<3){$('#note').focus();$('#note').setCustomValidity('Add a reason of at least three characters.');$('#note').reportValidity();$('#note').oninput=e=>e.target.setCustomValidity('');return}
+ if(!openCase(r)||(action==='Approved'&&r.status!=='Ready'))return;
+ error('');
+ try{
+  if(live){
+   await request('/api/cases/'+r.id+'/decision',{method:'POST',headers:{'X-Invoice-Desk':'local','Content-Type':'application/json'},body:JSON.stringify({action,revision:r.revision,note,fields})});
+   filter='All';query='';await load();
+  }else{
+   r.status=action;r.events.push({action,note,at:new Date().toISOString(),snapshot:JSON.stringify(r.fields)});
+   // Recompute duplicate precedence for the two matching sample documents.
+   for(const item of cases.filter(openCase)){
+    const prior=cases.filter(other=>other.id!==item.id&&other.fields.vendor===item.fields.vendor&&other.fields.invoice===item.fields.invoice&&(other.status==='Approved'||(other.id<item.id&&openCase(other))));
+    item.issues=item.issues.filter(s=>!s.startsWith('Duplicate')&&!s.startsWith('Purchase order already'));
+    if(prior.length)item.issues.push('Duplicate vendor and invoice number');
+    if(cases.some(other=>other.status==='Approved'&&other.fields.po===item.fields.po))item.issues.push('Purchase order already approved');
+    item.status=item.issues.length?'Review':'Ready';
+   }
+   filter='All';query='';render();
+  }
+ }catch(e){error(e.message)}
+}
+async function upload(e){
+ const file=e.target.files[0];if(!file)return;
+ if(file.size>2000000){error('The PDF exceeds 2 MB.');return}
+ const fd=new FormData();fd.append('file',file);error('');$('#upload').disabled=true;
+ try{const r=await request('/api/import',{method:'POST',headers:{'X-Invoice-Desk':'local'},body:fd});selected=r.id;filter='All';query='';await load();$('#list').scrollTop=$('#list').scrollHeight}
+ catch(err){error(err.message);$('#file').value='';$('#upload').disabled=false}
+}
+function exportLog(){
+ const events=cases.flatMap(r=>r.events.map(e=>({case_id:r.id,...e,fields:JSON.parse(e.snapshot),snapshot:undefined})));
+ const url=URL.createObjectURL(new Blob([JSON.stringify(events,null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='invoice-audit.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),500);
+}
+function evaluation(){
+ const m=metrics,bar=(t,n)=>'<div class="row"><b>'+t+'</b><span>'+pct(n/m.fields)+'</span></div><div class="bar"><i style="width:'+100*n/m.fields+'%"></i></div>';
+ page.innerHTML=intro('Model evaluation','250 generated PDFs · Five layouts · Eight fields each · Fixed benchmark independent of the queue')+
+ cards([['Field accuracy',pct(m.correct/m.fields),m.correct+' of '+m.fields+' values correct'],['Complete records',pct(m.all_correct/m.documents),'All eight values correct'],['Missed exceptions',m.missed,'Of '+(m.true_hold+m.missed)+' planted discrepancies'],['Clean files held',m.false_hold,'Of '+(m.clean_ready+m.false_hold)+' valid invoices']])+
+ '<div class="two"><div class="panel"><h2>Field extraction</h2><p>A logistic regression model learns which field a label denotes from fragments of characters. The fuzzy and exact comparisons use the same '+m.training_labels+' training labels.</p>'+bar('Character-based classifier',m.correct)+bar('Closest label by spelling',m.fuzzy)+bar('Exact label lookup',m.exact)+'<p>Two layouts use known labels. Three change the wording. The unfamiliar label “Payable now” is one reason the fifth layout needs manual review.</p></div>'+
+ '<div class="panel"><h2>Routing outcomes</h2><p>Routing also checks numbers, prices, receipts, vendors and orders. A hold can come from uncertain extraction even when an invoice is correct.</p>'+table(['Actual status','Held','Ready'],[['Discrepancy',m.true_hold,m.missed],['Valid',m.false_hold,m.clean_ready]])+'<p>Of the invoices routed to review, '+pct(m.true_hold/(m.true_hold+m.false_hold))+' have planted discrepancies. Every ready invoice still needs human approval.</p></div></div>'+
+ '<div class="wide panel"><h2>What the test can establish</h2><p>The benchmark repeats five template families. Its 2,000 values are correlated. The fifth family accounts for all 100 missing or incorrect fields. A separate duplicate test checks record history. Before any business pilot, collect independently labeled vendor samples and test by supplier, scan quality and layout.</p><button id="back">Return to review queue</button></div>';
+ $('#back').onclick=()=>{view='queue';render()};
+}
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{view=b.dataset.view;error('');render()});load().catch(e=>error(e.message));
+</script></html>

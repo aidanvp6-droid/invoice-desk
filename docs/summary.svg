@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 235" width="1000" height="235" role="img" aria-labelledby="title">
+<title id="title">Invoice Desk   /   Extraction accuracy on synthetic PDFs</title>
+<rect width="1000" height="235" rx="18" fill="#19356F"/>
+<g fill="white" font-family="Arial, sans-serif">
+<text x="34" y="41" font-weight="bold" font-size="21">Invoice Desk   /   Extraction accuracy on synthetic PDFs</text>
+<path stroke="#ffffff" opacity=".23" d="M34 61H966M335 84V168M657 84V168"/><text x="34" y="125" font-size="49" font-weight="bold" fill="#ffffff">40.0%</text><text x="36" y="157" font-size="21">Exact match</text><text x="357" y="125" font-size="49" font-weight="bold" fill="#ffffff">87.5%</text><text x="359" y="157" font-size="21">Closest spelling</text><text x="680" y="125" font-size="49" font-weight="bold" fill="#B8DFFF">95.0%</text><text x="682" y="157" font-size="21">Text classifier</text><text x="35" y="209" font-size="18" fill="#DFEDEB">250 synthetic PDFs   ·   Five templates   ·   Higher field accuracy is better</text></g></svg>

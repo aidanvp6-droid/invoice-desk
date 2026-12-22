@@ -1,0 +1,251 @@
+layout,case,kind,correct,exact,fuzzy,needs_review,flagged,reasons,vendor,invoice,po,date,sku,qty,price,total
+1,1,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,2,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,3,price,8,8,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+1,4,receipt,8,8,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+1,5,total,8,8,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+1,6,supplier,8,8,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+1,7,unknown,8,8,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+1,8,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,9,quantity,8,8,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+1,10,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,11,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,12,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,13,price,8,8,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+1,14,receipt,8,8,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+1,15,total,8,8,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+1,16,supplier,8,8,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+1,17,unknown,8,8,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+1,18,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,19,quantity,8,8,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+1,20,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,21,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,22,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,23,price,8,8,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+1,24,receipt,8,8,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+1,25,total,8,8,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+1,26,supplier,8,8,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+1,27,unknown,8,8,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+1,28,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,29,quantity,8,8,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+1,30,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,31,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,32,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,33,price,8,8,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+1,34,receipt,8,8,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+1,35,total,8,8,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+1,36,supplier,8,8,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+1,37,unknown,8,8,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+1,38,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,39,quantity,8,8,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+1,40,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,41,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,42,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,43,price,8,8,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+1,44,receipt,8,8,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+1,45,total,8,8,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+1,46,supplier,8,8,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+1,47,unknown,8,8,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+1,48,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+1,49,quantity,8,8,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+1,50,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,1,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,2,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,3,price,8,8,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+2,4,receipt,8,8,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+2,5,total,8,8,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+2,6,supplier,8,8,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+2,7,unknown,8,8,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+2,8,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,9,quantity,8,8,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+2,10,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,11,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,12,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,13,price,8,8,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+2,14,receipt,8,8,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+2,15,total,8,8,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+2,16,supplier,8,8,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+2,17,unknown,8,8,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+2,18,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,19,quantity,8,8,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+2,20,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,21,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,22,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,23,price,8,8,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+2,24,receipt,8,8,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+2,25,total,8,8,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+2,26,supplier,8,8,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+2,27,unknown,8,8,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+2,28,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,29,quantity,8,8,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+2,30,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,31,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,32,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,33,price,8,8,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+2,34,receipt,8,8,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+2,35,total,8,8,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+2,36,supplier,8,8,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+2,37,unknown,8,8,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+2,38,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,39,quantity,8,8,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+2,40,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,41,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,42,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,43,price,8,8,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+2,44,receipt,8,8,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+2,45,total,8,8,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+2,46,supplier,8,8,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+2,47,unknown,8,8,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+2,48,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+2,49,quantity,8,8,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+2,50,clean,8,8,8,0,0,,1,1,1,1,1,1,1,1
+3,1,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,2,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,3,price,8,0,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+3,4,receipt,8,0,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+3,5,total,8,0,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+3,6,supplier,8,0,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+3,7,unknown,8,0,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+3,8,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,9,quantity,8,0,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+3,10,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,11,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,12,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,13,price,8,0,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+3,14,receipt,8,0,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+3,15,total,8,0,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+3,16,supplier,8,0,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+3,17,unknown,8,0,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+3,18,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,19,quantity,8,0,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+3,20,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,21,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,22,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,23,price,8,0,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+3,24,receipt,8,0,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+3,25,total,8,0,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+3,26,supplier,8,0,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+3,27,unknown,8,0,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+3,28,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,29,quantity,8,0,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+3,30,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,31,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,32,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,33,price,8,0,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+3,34,receipt,8,0,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+3,35,total,8,0,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+3,36,supplier,8,0,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+3,37,unknown,8,0,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+3,38,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,39,quantity,8,0,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+3,40,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,41,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,42,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,43,price,8,0,8,1,1,Unit price mismatch,1,1,1,1,1,1,1,1
+3,44,receipt,8,0,8,1,1,Insufficient goods received,1,1,1,1,1,1,1,1
+3,45,total,8,0,8,1,1,Line arithmetic mismatch,1,1,1,1,1,1,1,1
+3,46,supplier,8,0,8,1,1,Supplier mismatch,1,1,1,1,1,1,1,1
+3,47,unknown,8,0,8,1,1,Purchase order not found,1,1,1,1,1,1,1,1
+3,48,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+3,49,quantity,8,0,8,1,1,Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+3,50,clean,8,0,8,0,0,,1,1,1,1,1,1,1,1
+4,1,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,2,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,3,price,8,0,6,1,1,Verify label • Invoice reference / Unit price mismatch,1,1,1,1,1,1,1,1
+4,4,receipt,8,0,6,1,1,Verify label • Invoice reference / Insufficient goods received,1,1,1,1,1,1,1,1
+4,5,total,8,0,6,1,1,Verify label • Invoice reference / Line arithmetic mismatch,1,1,1,1,1,1,1,1
+4,6,supplier,8,0,6,1,1,Verify label • Invoice reference / Supplier mismatch,1,1,1,1,1,1,1,1
+4,7,unknown,8,0,6,1,1,Verify label • Invoice reference / Purchase order not found,1,1,1,1,1,1,1,1
+4,8,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,9,quantity,8,0,6,1,1,Verify label • Invoice reference / Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+4,10,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,11,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,12,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,13,price,8,0,6,1,1,Verify label • Invoice reference / Unit price mismatch,1,1,1,1,1,1,1,1
+4,14,receipt,8,0,6,1,1,Verify label • Invoice reference / Insufficient goods received,1,1,1,1,1,1,1,1
+4,15,total,8,0,6,1,1,Verify label • Invoice reference / Line arithmetic mismatch,1,1,1,1,1,1,1,1
+4,16,supplier,8,0,6,1,1,Verify label • Invoice reference / Supplier mismatch,1,1,1,1,1,1,1,1
+4,17,unknown,8,0,6,1,1,Verify label • Invoice reference / Purchase order not found,1,1,1,1,1,1,1,1
+4,18,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,19,quantity,8,0,6,1,1,Verify label • Invoice reference / Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+4,20,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,21,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,22,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,23,price,8,0,6,1,1,Verify label • Invoice reference / Unit price mismatch,1,1,1,1,1,1,1,1
+4,24,receipt,8,0,6,1,1,Verify label • Invoice reference / Insufficient goods received,1,1,1,1,1,1,1,1
+4,25,total,8,0,6,1,1,Verify label • Invoice reference / Line arithmetic mismatch,1,1,1,1,1,1,1,1
+4,26,supplier,8,0,6,1,1,Verify label • Invoice reference / Supplier mismatch,1,1,1,1,1,1,1,1
+4,27,unknown,8,0,6,1,1,Verify label • Invoice reference / Purchase order not found,1,1,1,1,1,1,1,1
+4,28,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,29,quantity,8,0,6,1,1,Verify label • Invoice reference / Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+4,30,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,31,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,32,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,33,price,8,0,6,1,1,Verify label • Invoice reference / Unit price mismatch,1,1,1,1,1,1,1,1
+4,34,receipt,8,0,6,1,1,Verify label • Invoice reference / Insufficient goods received,1,1,1,1,1,1,1,1
+4,35,total,8,0,6,1,1,Verify label • Invoice reference / Line arithmetic mismatch,1,1,1,1,1,1,1,1
+4,36,supplier,8,0,6,1,1,Verify label • Invoice reference / Supplier mismatch,1,1,1,1,1,1,1,1
+4,37,unknown,8,0,6,1,1,Verify label • Invoice reference / Purchase order not found,1,1,1,1,1,1,1,1
+4,38,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,39,quantity,8,0,6,1,1,Verify label • Invoice reference / Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+4,40,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,41,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,42,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,43,price,8,0,6,1,1,Verify label • Invoice reference / Unit price mismatch,1,1,1,1,1,1,1,1
+4,44,receipt,8,0,6,1,1,Verify label • Invoice reference / Insufficient goods received,1,1,1,1,1,1,1,1
+4,45,total,8,0,6,1,1,Verify label • Invoice reference / Line arithmetic mismatch,1,1,1,1,1,1,1,1
+4,46,supplier,8,0,6,1,1,Verify label • Invoice reference / Supplier mismatch,1,1,1,1,1,1,1,1
+4,47,unknown,8,0,6,1,1,Verify label • Invoice reference / Purchase order not found,1,1,1,1,1,1,1,1
+4,48,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+4,49,quantity,8,0,6,1,1,Verify label • Invoice reference / Ordered quantity mismatch / Insufficient goods received,1,1,1,1,1,1,1,1
+4,50,clean,8,0,6,0,1,Verify label • Invoice reference,1,1,1,1,1,1,1,1
+5,1,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,2,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,3,price,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,4,receipt,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,5,total,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,6,supplier,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Supplier mismatch / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,7,unknown,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Purchase order not found / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,8,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,9,quantity,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,10,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,11,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,12,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,13,price,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,14,receipt,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,15,total,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,16,supplier,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Supplier mismatch / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,17,unknown,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Purchase order not found / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,18,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,19,quantity,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,20,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,21,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,22,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,23,price,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,24,receipt,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,25,total,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,26,supplier,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Supplier mismatch / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,27,unknown,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Purchase order not found / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,28,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,29,quantity,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,30,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,31,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,32,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,33,price,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,34,receipt,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,35,total,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,36,supplier,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Supplier mismatch / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,37,unknown,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Purchase order not found / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,38,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,39,quantity,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,40,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,41,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,42,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,43,price,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,44,receipt,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,45,total,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,46,supplier,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Supplier mismatch / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,47,unknown,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Purchase order not found / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,48,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,49,quantity,6,0,5,1,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0
+5,50,clean,6,0,5,0,1,"Verify label • Seller name / Missing fields • invoice, total / Check invoice number / Check units or USD amounts",1,0,1,1,1,1,1,0

@@ -1,0 +1,13 @@
+{
+  "documents": 250,
+  "training_labels": 64,
+  "fields": 2000,
+  "correct": 1900,
+  "fuzzy": 1750,
+  "exact": 800,
+  "all_correct": 200,
+  "true_hold": 150,
+  "missed": 0,
+  "false_hold": 40,
+  "clean_ready": 60
+}

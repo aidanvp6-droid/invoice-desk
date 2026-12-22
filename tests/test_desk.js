@@ -1,0 +1,25 @@
+const fs=require('node:fs'), vm=require('node:vm'),assert=require('node:assert/strict');
+const html=fs.readFileSync('Invoice-Desk.html','utf8');
+const nodes={},doc={querySelectorAll:()=>[],querySelector:k=>nodes[k]??={value:'Checked against receipt',scrollIntoView(){}}};
+const ctx=vm.createContext({document:doc,window:{innerWidth:1024},console});
+const run=s=>vm.runInContext(s,ctx);
+run(html.split('<script>')[1].split('</script>')[0]);
+assert.match(nodes['#detail'].innerHTML,/Unit price mismatch/);
+assert.match(nodes['#detail'].innerHTML,/\$35.00 above/);
+assert.match(nodes['#detail'].innerHTML,/disabled/);
+run('selected=2;listing()');
+assert.match(nodes['#detail'].innerHTML,/Ready for human approval/);
+run("decide(cases[1],'Approved')");
+assert.equal(run('cases[1].status'),'Approved');
+assert.equal(run('cases[6].status'),'Review');
+assert.match(nodes['#detail'].innerHTML,/Decision recorded/);
+run("filter='Ready';listing()");
+assert.equal(run("cases.filter(x=>x.status==='Ready').length"),5);
+run("query='zzz';listing()");
+assert.match(nodes['#list'].innerHTML,/No matching/);
+run("evaluation()");
+assert.match(nodes['#page'].innerHTML,/95.0%/);
+run("load();decide(cases[1],'Rejected')");
+assert.equal(run('cases[6].status'),'Ready');
+assert.equal(run("esc('<script>')"),'&lt;script&gt;');
+console.log('Offline rendering and decision checks passed.')
